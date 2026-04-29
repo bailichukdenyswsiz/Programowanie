@@ -1,0 +1,63 @@
+body {
+    font-family: "Calibri", sans-serif;
+    font-size: 18px; 
+    color: darkblue; 
+}
+
+p:first-of-type {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+div {
+    width: 450px;
+    height: 200px;
+    overflow-y: auto;
+    text-align: justify;
+    background-color: transparent;
+    border: 3px dashed darkblue; 
+    margin: 20px auto;
+    padding: 15px;
+}
+
+p:nth-of-type(2) {
+    text-align: center;
+}
+
+a, a:hover, a:visited, a:active {
+    color: green;
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+    margin-left: 55%; 
+}
+
+table td {
+    border: 1px solid gray;
+    padding: 10px 25px;
+    text-align: center; 
+}
+
+table tr:nth-child(2) {
+    background-color: #a6b5c9; 
+}
+
+p:last-of-type {
+    font-weight: bold;
+    text-align: center;
+}
+
+.red-text {
+    color: red;
+}
+
+.orange-text {
+    color: orange;
+}
+
+ul {
+    list-style-type: circle;
+}
